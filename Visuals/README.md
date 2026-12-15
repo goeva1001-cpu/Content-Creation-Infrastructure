@@ -17,12 +17,10 @@
 
 ## إزاي بتشتغل مع بعض
 
-```
-ComfyUI / Diffusers / InvokeAI   →  توليد الصورة
-        ↓ rembg / backgroundremover  →  شيل الخلفية
-        ↓ OpenCV / chaiNNer          →  مقاس، تكبير، تحسين
-الصور جاهزة لمجلد Video_Automation
-```
+1. **ComfyUI** أو **Diffusers** أو **InvokeAI** → توليد الصورة.
+2. **rembg** أو **backgroundremover** → شيل الخلفية.
+3. **OpenCV** أو **chaiNNer** → مقاس، تكبير، تحسين.
+4. النتيجة: صور جاهزة لمجلد `Video_Automation`.
 
 ## مقاسات مهمة
 
